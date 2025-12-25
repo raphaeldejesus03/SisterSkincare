@@ -1,0 +1,87 @@
+{
+  "expo": {
+    "name": "Sister Skincare",
+    "slug": "sister-skincare-improved",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/Logo_2.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/Logo_2.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#E1E0DC"
+    },
+    "scheme": "sister-skincare",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sisterskincare.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Sister Skincare uses the camera to capture your face for skin analysis.",
+        "NSMicrophoneUsageDescription": "Sister Skincare uses the microphone to record video for skin analysis.",
+        "NSLocationWhenInUseUsageDescription": "Sister Skincare uses your location to provide weather-based skincare recommendations.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/Logo_2.png",
+        "backgroundColor": "#E1E0DC"
+      },
+      "package": "com.sisterskincare.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/Logo_2.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Sister Skincare to access your camera to capture your face for skin analysis.",
+          "microphonePermission": "Allow Sister Skincare to access your microphone to record video for skin analysis.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Sister Skincare uses your location to provide weather-based skincare recommendations.",
+          "locationWhenInUsePermission": "Sister Skincare uses your location to provide weather-based skincare recommendations."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "16.0"
+          }
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0fc16b60-bf16-42dc-89f1-1297bc4f0fd0"
+      }
+    }
+  }
+}
